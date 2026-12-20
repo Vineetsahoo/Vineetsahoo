@@ -21,14 +21,12 @@
   <img src="./tech-stack.svg" alt="Tech stack. Frontend: React, Next.js, TypeScript, Tailwind, JavaScript, HTML5, CSS3. Backend: Node.js, Express, Python. Databases: MongoDB, MySQL, PostgreSQL, Supabase, Firebase. Languages: Python, C++. Cloud and DevOps: AWS, Docker, Kubernetes, OpenShift, Terraform, Ansible, Jenkins, GitHub Actions, Linux. Security and Observability: Prometheus, Grafana, Checkmarx, SonarQube, Trivy, Semgrep, Bandit." width="100%"/>
 </p>
 <a id="activity"></a>
-<img src="./section-activity.svg" alt="03 Activity" width="100%"/>
-
-<p align="center">
+<img src="./section-activity.svg" alt="03 Activity" width="100%"/><p align="center">
   <img src="https://streak-stats.demolab.com?user=Vineetsahoo&theme=dark&hide_border=true&background=0A0A0A&stroke=30363D&ring=C6FF3D&fire=C6FF3D&currStreakLabel=C6FF3D&sideNums=ECE6D6&currStreakNum=FFFFFF&sideLabels=8B949E&dates=8B949E&border_radius=8" alt="Vineet's GitHub Streak" />
 </p><p align="center"><img src="./divider-segments.svg" alt="" width="100%"/></p><a id="contact"></a>
 <img src="./section-contact.svg" alt="04 Contact" width="100%"/>
 <p align="right">
-  <img src="./vineet-wave.svg" alt="Vineet waving" width="85" height="85" align="left"/>
+  <img src="./vineet-wave.svg" alt="Vineet waving" width="117" height="85" align="left"/>
   <a href="https://www.linkedin.com/in/vineet-sahoo-81b022311/" title="LinkedIn"><img src="./contact-linkedin.svg" alt="LinkedIn" width="64" height="64" align="middle"/></a>&ensp;
   <a href="https://vineet-sahoo.netlify.app/" title="Portfolio"><img src="./contact-portfolio.svg" alt="Portfolio" width="64" height="64" align="middle"/></a>&ensp;
   <a href="mailto:vineetsahoo3@gmail.com" title="Email"><img src="./contact-email.svg" alt="Email" width="64" height="64" align="middle"/></a>&ensp;
