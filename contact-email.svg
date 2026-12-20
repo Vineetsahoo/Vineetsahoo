@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Email">
+  <title>Email</title>
+  <style>
+    .mail{transform-origin:78px 102px;animation:mail 8s cubic-bezier(.32,0,.22,1) infinite}
+    @keyframes mail{0%{transform:none;}50%{transform:none;}53%{transform:rotate(4deg) translateY(3px);}56%{transform:rotate(-4deg) translateY(-1px);}59%{transform:rotate(2deg);}62%{transform:rotate(-1deg);}65%{transform:none;}100%{transform:none;}}
+    .bolt{transform-origin:80px 101px;animation:bolt 8s cubic-bezier(.32,0,.22,1) infinite}
+    @keyframes bolt{0%{transform:none;}50%{transform:none;}53%{transform:scale(.83,.73) rotate(-8deg);}56%{transform:scale(1.01,1.023) rotate(2deg);}59%{transform:scale(.95);}61%{transform:scale(1.04);}65%{transform:none;}100%{transform:none;}}
+    .zap{transform-origin:46px 49px;animation:zap 8s cubic-bezier(.32,0,.22,1) infinite}
+    @keyframes zap{0%{transform:none;}52%{transform:none;}54%{transform:scale(.35);opacity:0.3;}57%{transform:scale(1.12);opacity:1;}60%{transform:scale(.89);}64%{transform:none;}100%{transform:none;}}
+    .pow{transform-origin:56px 42px;animation:pow 8s cubic-bezier(.32,0,.22,1) infinite}
+    @keyframes pow{0%{transform:none;}53%{transform:none;}55%{transform:scale(.35);opacity:0.3;}58%{transform:scale(1.12);opacity:1;}61%{transform:scale(.89);}65%{transform:none;}100%{transform:none;}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <linearGradient id="lime" x1="0" y1="0" x2=".66" y2="1"><stop offset="0" stop-color="#E1FF85" stop-opacity="1"/><stop offset="0.26" stop-color="#C6FF3D" stop-opacity="1"/><stop offset="0.75" stop-color="#C6FF3D" stop-opacity="1"/><stop offset="1" stop-color="#B4ED26" stop-opacity="1"/></linearGradient><linearGradient id="paper" x1="0" y1="0" x2=".66" y2="1"><stop offset="0" stop-color="#FFFCF1" stop-opacity="1"/><stop offset="0.57" stop-color="#ECE6D6" stop-opacity="1"/><stop offset="1" stop-color="#D9D1BB" stop-opacity="1"/></linearGradient><linearGradient id="ink" x2="0" y2="1"><stop offset="0" stop-color="#24241F" stop-opacity="1"/><stop offset="0.24" stop-color="#0A0A0A" stop-opacity="1"/><stop offset="1" stop-color="#050505" stop-opacity="1"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".66" y2="1"><stop offset="0" stop-color="#F4F0E4" stop-opacity="1"/><stop offset="0.36" stop-color="#F4F0E4" stop-opacity="1"/><stop offset="0.85" stop-color="#B7B09C" stop-opacity="1"/><stop offset="1" stop-color="#ECE6D6" stop-opacity="1"/></linearGradient>
+    <linearGradient id="shine" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.47"/><stop offset="0.18" stop-color="#F4F0E4" stop-opacity="0"/><stop offset="0.87" stop-color="#6B6B60" stop-opacity="0"/><stop offset="1" stop-color="#0A0A0A" stop-opacity="0.1"/></linearGradient>
+    <path id="tile" d="M80 1C110 1 126 1 138 8C148 14 154 23 157 36C159 46 159 60 159 80S159 114 157 124C154 137 148 146 138 152C126 159 110 159 80 159S34 159 22 152C12 146 6 137 3 124C1 114 1 100 1 80S1 46 3 36C6 23 12 14 22 8C34 1 50 1 80 1Z"/>
+  </defs>
+  <use xlink:href="#tile" fill="url(#paper)"/>
+  <use xlink:href="#tile" fill="url(#shine)" stroke="url(#rim)" stroke-width="1.5"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="2" transform="translate(2 2) scale(.975)"/>
+
+  <g class="mail">
+    <g transform="rotate(-9 80 84)">
+      <path fill="url(#ink)" d="M22 71L76 45Q80 43 84 45L138 71L80 101Z"/>
+      <path class="bolt" d="M89 24H131L104 56H130L79 98L89 68H60Z" stroke="#0A0A0A" stroke-width="5.8" stroke-linejoin="round" fill="url(#lime)"/>
+      <path d="M19 75L61 97L20 131Q19 129 19 126ZM141 75L99 97L140 131Q141 129 141 126Z" fill="#0A0A0A"/>
+      <path d="M24 135L66 100L77 106Q80 108 83 106L94 100L136 135Q134 137 128 137H32Q26 137 24 135Z" fill="url(#ink)"/>
+    </g>
+    <g fill="#0A0A0A" stroke="#0A0A0A" stroke-linejoin="round">
+      <path class="zap" d="M46 51L25 44L29 36L48 48Z"/>
+      <path class="pow" d="M54 44L41 25L49 21L58 42Z"/>
+    </g>
+  </g>
+</svg>

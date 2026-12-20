@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Portfolio">
+  <title>Portfolio</title>
+  <style>
+    .tilt{transform-origin:77px 115px;animation:tilt 8s cubic-bezier(.32,0,.22,1) infinite}
+    @keyframes tilt{0%{transform:none;}26%{transform:none;}29%{transform:rotate(3deg) translateY(2px);}33%{transform:rotate(-3deg) translateY(-2px);}39%{transform:none;}100%{transform:none;}}
+    .file{transform-origin:79px 100px;animation:file 8s cubic-bezier(.32,0,.22,1) infinite}
+    @keyframes file{0%{transform:none;}27%{transform:none;}30%{transform:translateY(10px);}34%{transform:translate(1px,-6px) rotate(3deg);}38%{transform:translate(1px,-5px) rotate(2deg);}43%{transform:none;}100%{transform:none;}}
+    .flap{transform-origin:30px 136px;animation:flap 8s cubic-bezier(.32,0,.22,1) infinite}
+    @keyframes flap{0%{transform:none;}28%{transform:none;}34%{transform:scaleY(.84) skewX(-5deg);}40%{transform:scaleY(1.04);}44%{transform:none;}100%{transform:none;}}
+    .launch{transform-origin:84px 104px;animation:launch 8s cubic-bezier(.32,0,.22,1) infinite}
+    @keyframes launch{0%{transform:none;}32%{transform:none;}34%{transform:translate(-3px,3px);}37%{transform:translate(7px,-5px);}41%{transform:none;}100%{transform:none;}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <linearGradient id="lime" x1="0" y1="0" x2=".66" y2="1"><stop offset="0" stop-color="#E1FF85" stop-opacity="1"/><stop offset="0.26" stop-color="#C6FF3D" stop-opacity="1"/><stop offset="0.75" stop-color="#C6FF3D" stop-opacity="1"/><stop offset="1" stop-color="#B4ED26" stop-opacity="1"/></linearGradient><linearGradient id="paper" x1="0" y1="0" x2=".66" y2="1"><stop offset="0" stop-color="#FFFCF1" stop-opacity="1"/><stop offset="0.57" stop-color="#ECE6D6" stop-opacity="1"/><stop offset="1" stop-color="#D9D1BB" stop-opacity="1"/></linearGradient>
+    <linearGradient id="carbon" x1="0" y1="0" x2=".66" y2="1"><stop offset="0" stop-color="#292A22" stop-opacity="1"/><stop offset="0.3" stop-color="#141412" stop-opacity="1"/><stop offset="0.68" stop-color="#0A0A0A" stop-opacity="1"/><stop offset="1" stop-color="#171912" stop-opacity="1"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2=".66" y2="1"><stop offset="0" stop-color="#C6FF3D" stop-opacity="1"/><stop offset="0.16" stop-color="#8F8C7F" stop-opacity="1"/><stop offset="0.35" stop-color="#3B3B35" stop-opacity="1"/><stop offset="0.64" stop-color="#252522" stop-opacity="1"/><stop offset="0.88" stop-color="#565944" stop-opacity="1"/><stop offset="1" stop-color="#C6FF3D" stop-opacity="1"/></linearGradient>
+    <linearGradient id="shine" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.13"/><stop offset="0.18" stop-color="#F4F0E4" stop-opacity="0"/><stop offset="0.87" stop-color="#6B6B60" stop-opacity="0"/><stop offset="1" stop-color="#0A0A0A" stop-opacity="0.28"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r=".54"><stop offset="0" stop-color="#C6FF3D" stop-opacity="0.75"/><stop offset="0.45" stop-color="#C6FF3D" stop-opacity="0.1"/><stop offset="1" stop-color="#C6FF3D" stop-opacity="0"/></radialGradient>
+    <path id="tile" d="M80 1C110 1 126 1 138 8C148 14 154 23 157 36C159 46 159 60 159 80S159 114 157 124C154 137 148 146 138 152C126 159 110 159 80 159S34 159 22 152C12 146 6 137 3 124C1 114 1 100 1 80S1 46 3 36C6 23 12 14 22 8C34 1 50 1 80 1Z"/>
+  </defs>
+  <use xlink:href="#tile" fill="url(#carbon)"/>
+  <use xlink:href="#tile" fill="url(#glow)"/><use xlink:href="#tile" transform="rotate(180 80 80)" fill="url(#glow)" opacity=".52"/>
+  <use xlink:href="#tile" fill="url(#shine)" stroke="url(#rim)" stroke-width="1.5"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="2" transform="translate(2 2) scale(.975)"/>
+
+  <g class="tilt">
+    <g transform="rotate(-10 80 82)">
+      <path fill="url(#lime)" d="M19 59Q19 49 28 49H56L66 59H110Q119 59 119 68L100 136H29Q19 136 19 126Z"/>
+      <path fill="#0A0A0A" d="M25 60Q25 55 30 55H54L64 65H109Q115 65 115 70L95 126H25Z"/>
+      <g class="file">
+        <g transform="matrix(1 -.045 -.22 1 14 0)">
+          <rect x="38" y="30" width="90" height="80" rx="5" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="5"/>
+          <rect x="38" y="30" width="90" height="80" rx="5" fill="url(#paper)" stroke="#F4F0E4" stroke-width="1.2"/>
+          <path d="M55 41L47 47L55 53M70 41L78 47L70 53M65 39L60 55" stroke="#0A0A0A" stroke-width="4.9" fill="none" stroke-linejoin="round"/>
+          <path d="M86 44H117V51H86ZM47 61H70V67H47ZM75 61H107V67H75Z" fill="#0A0A0A"/>
+        </g>
+      </g>
+      <g class="flap">
+        <path fill="#0A0A0A" d="M21 127L36 77Q39 67 51 67H139L143 84L126 130Z"/>
+        <path d="M20 126L39 80Q42 72 52 72H142Q151 72 148 81L130 126Q126 136 117 136H29Q19 136 20 126Z" fill="url(#lime)"/>
+        <path d="M27 112L40 80Q43 73 52 73H142Q147 73 148 77" fill="none" stroke="#F4F0E4" stroke-opacity=".62" stroke-width="2"/>
+        <path class="launch" d="M62 116L88 96H71L74 84H110L102 118H89L93 105L69 125Z" fill="#0A0A0A"/>
+      </g>
+    </g>
+  </g>
+</svg>
