@@ -27,10 +27,10 @@
 <img src="./section-contact.svg" alt="04 Contact" width="100%"/>
 <p align="right">
   <img src="./vineet-wave.svg" alt="Vineet waving" width="117" height="85" align="left"/>
-  <a href="https://www.linkedin.com/in/vineet-sahoo-81b022311/" title="LinkedIn"><img src="./contact-linkedin.svg" alt="LinkedIn" width="64" height="64" align="middle"/></a>&ensp;
-  <a href="https://vineet-sahoo.netlify.app/" title="Portfolio"><img src="./contact-portfolio.svg" alt="Portfolio" width="64" height="64" align="middle"/></a>&ensp;
-  <a href="mailto:vineetsahoo3@gmail.com" title="Email"><img src="./contact-email.svg" alt="Email" width="64" height="64" align="middle"/></a>&ensp;
-  <a href="https://www.instagram.com/sahoo_era/" title="Instagram @sahoo_era"><img src="./contact-instagram.svg" alt="Instagram" width="64" height="64" align="middle"/></a>
+  <a href="https://www.linkedin.com/in/vineet-sahoo-81b022311/" title="LinkedIn"><img src="./contact-linkedin.svg" alt="LinkedIn" width="60" height="60" align="middle"/></a>&ensp;
+  <a href="https://vineet-sahoo.netlify.app/" title="Portfolio"><img src="./contact-portfolio.svg" alt="Portfolio" width="60" height="60" align="middle"/></a>&ensp;
+  <a href="mailto:vineetsahoo3@gmail.com" title="Email"><img src="./contact-email.svg" alt="Email" width="60" height="60" align="middle"/></a>&ensp;
+  <a href="https://www.instagram.com/sahoo_era/" title="Instagram @sahoo_era"><img src="./contact-instagram.svg" alt="Instagram" width="60" height="60" align="middle"/></a>
 </p><p align="center">
   <img src="./footer.svg" alt="Animated Kubernetes cluster where pods are killed and replaced while the service heartbeat stays alive. Pods die. The service doesn't." width="100%"/>
 </p>
