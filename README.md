@@ -23,6 +23,11 @@
 <a id="activity"></a>
 <img src="./section-activity.svg" alt="03 Activity" width="100%"/><p align="center">
   <img src="https://streak-stats.demolab.com?user=Vineetsahoo&theme=dark&hide_border=true&background=0A0A0A&stroke=30363D&ring=C6FF3D&fire=C6FF3D&currStreakLabel=C6FF3D&sideNums=ECE6D6&currStreakNum=FFFFFF&sideLabels=8B949E&dates=8B949E&border_radius=8" alt="Vineet's GitHub Streak" />
+  <p align="center">
+  <img src="./before-i-code.svg"
+       alt="Before I Code — Observe, Simplify, Stress Test"
+       width="100%"/>
+</p>
 </p><p align="center"><img src="./divider-segments.svg" alt="" width="100%"/></p><a id="contact"></a>
 <img src="./section-contact.svg" alt="04 Contact" width="100%"/>
 <p align="right">
