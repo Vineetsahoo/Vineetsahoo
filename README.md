@@ -1,7 +1,7 @@
 <p align="center">
   <img src="./hero.svg" alt="Vineet Sahoo. I build the interface, and the pipeline under it." width="100%"/>
 </p><p align="center">
-  <a href="https://vineetsahoo.netlify.app/"><img src="./icon-portfolio.svg" height="44" alt="Portfolio"/></a>&nbsp;
+  <a href="https://vineetsahoo.vercel.app/"><img src="./icon-portfolio.svg" height="44" alt="Portfolio"/></a>&nbsp;
   <a href="#work"><img src="./icon-work.svg" height="44" alt="Work"/></a>&nbsp;
   <a href="#stack"><img src="./icon-stack.svg" height="44" alt="Stack"/></a>&nbsp;
   <a href="#activity"><img src="./icon-activity.svg" height="44" alt="Activity"/></a>&nbsp;
